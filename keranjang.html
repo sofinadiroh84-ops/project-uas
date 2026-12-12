@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keranjang | BayiKu Store</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header"><div class="container nav"><a href="index.html" class="brand">🍼 BayiKu Store</a>
+<button id="menuBtn" aria-label="Buka menu">☰</button>
+<nav id="menu" aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="keranjang.html">Keranjang <span class="cart-count">0</span></a><a href="pesanan.html">Pesanan</a></nav></div></header>
+<main class="container"><h1>Keranjang &amp; Checkout</h1>
+<div class="two-col">
+<section aria-label="Isi keranjang"><div id="isiKeranjang"></div>
+<div class="promo"><input type="text" id="kodePromo" placeholder="Kode promo"><button class="btn small" id="btnPromo" type="button">Pakai</button></div></section>
+<aside><form id="formCheckout" novalidate><h2>Data Pemesan</h2>
+<label>Nama lengkap<input type="text" id="nama"><span class="err"></span></label>
+<label>Email<input type="email" id="email"><span class="err"></span></label>
+<label>No. HP<input type="tel" id="telp" placeholder="08xxxxxxxxxx"><span class="err"></span></label>
+<label>Alamat<textarea id="alamat" rows="3"></textarea><span class="err"></span></label>
+<label>Wilayah<select id="wilayah"><option value="">-- Pilih --</option></select><span class="err"></span></label>
+<label>Pembayaran<select id="bayar"><option value="">-- Pilih --</option><option>Transfer Bank</option><option>E-Wallet</option><option>COD</option></select><span class="err"></span></label>
+<dl class="ringkas"><dt>Subtotal</dt><dd id="subtotal">Rp 0</dd><dt>Diskon</dt><dd id="diskon">Rp 0</dd><dt>Ongkir</dt><dd id="ongkir">Rp 0</dd><dt class="total">Total</dt><dd class="total" id="total">Rp 0</dd></dl>
+<button class="btn block" type="submit">Buat Pesanan</button></form></aside>
+</div></main>
+<footer class="site-footer"><div class="container"><p>&copy; 2026 BayiKu Store</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script></body></html>
